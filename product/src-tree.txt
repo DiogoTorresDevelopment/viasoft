@@ -1,0 +1,106 @@
+Listagem de caminhos de pasta
+O número de série do volume é 0E46-D9E8
+C:\PROJECTS\CHALLENGES\VIASOFT\PRODUCT\SRC
++---main
+|   +---java
+|   |   \---com
+|   |       \---viasoft
+|   |           \---product
+|   |               |   ProductApplication.java
+|   |               |   
+|   |               +---product
+|   |               |   +---domain
+|   |               |   |       BaseEntity.java
+|   |               |   |       Category.java
+|   |               |   |       Product.java
+|   |               |   |       
+|   |               |   +---dto
+|   |               |   |       CategoryCreateDTO.java
+|   |               |   |       CategoryResponseDTO.java
+|   |               |   |       CategoryUpdateDTO.java
+|   |               |   |       ProductCreateDTO.java
+|   |               |   |       ProductFilter.java
+|   |               |   |       ProductResponseDTO.java
+|   |               |   |       ProductUpdateDTO.java
+|   |               |   |       
+|   |               |   +---mapper
+|   |               |   |       CategoryMapper.java
+|   |               |   |       MapStructConfig.java
+|   |               |   |       ProductMapper.java
+|   |               |   |       
+|   |               |   +---repository
+|   |               |   |       CategoryRepository.java
+|   |               |   |       ProductListView.java
+|   |               |   |       ProductRepository.java
+|   |               |   |       ProductSpecifications.java
+|   |               |   |       
+|   |               |   +---service
+|   |               |   |       CategoryService.java
+|   |               |   |       ProductService.java
+|   |               |   |       
+|   |               |   \---web
+|   |               |           CategoryController.java
+|   |               |           ProductController.java
+|   |               |           
+|   |               \---shared
+|   |                   +---config
+|   |                   |       ActuatorInfoConfig.java
+|   |                   |       CorrelationIdFilter.java
+|   |                   |       JacksonConfig.java
+|   |                   |       JpaConfig.java
+|   |                   |       OpenApiConfig.java
+|   |                   |       WebConfig.java
+|   |                   |       
+|   |                   +---error
+|   |                   |       BadRequestException.java
+|   |                   |       ConflictException.java
+|   |                   |       DuplicateResourceException.java
+|   |                   |       ErrorCode.java
+|   |                   |       GlobalExceptionHandler.java
+|   |                   |       NotFoundException.java
+|   |                   |       
+|   |                   \---infra
+|   |                           DatabaseHealthIndicator.java
+|   |                           DevDataSeeder.java
+|   |                           FlywayConfig.java
+|   |                           Profiles.java
+|   |                           
+|   \---resources
+|       |   application-dev.properties
+|       |   application-prod.properties
+|       |   application-test.properties
+|       |   application.properties
+|       |   logback-spring.xml
+|       |   ValidationMessages.properties
+|       |   
+|       +---db
+|       |   \---migration
+|       |           V1__init.sql
+|       |           V2__add_audit_columns.sql
+|       |           
+|       +---static
+|       \---templates
+\---test
+    \---java
+        +---com
+        |   \---viasoft
+        |       \---product
+        |           |   ApplicationSmokeTest.java
+        |           |   
+        |           +---product
+        |           |   +---service
+        |           |   |       CategoryServiceTest.java
+        |           |   |       ProductServiceTest.java
+        |           |   |       
+        |           |   \---web
+        |           |           ProductApiIT.java
+        |           |           
+        |           +---shared
+        |           |       BaseIntegrationTest.java
+        |           |       
+        |           \---util
+        |                   TestDataFactory.java
+        |                   
+        \---resources
+                application-test.properties
+                
